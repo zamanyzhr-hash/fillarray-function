@@ -1,0 +1,6 @@
+C:\Users\almas\Desktop\New folder\fillarray_function\fillarray_function\bin\Debug\fillarray_function.exe.config
+C:\Users\almas\Desktop\New folder\fillarray_function\fillarray_function\bin\Debug\fillarray_function.exe
+C:\Users\almas\Desktop\New folder\fillarray_function\fillarray_function\bin\Debug\fillarray_function.pdb
+C:\Users\almas\Desktop\New folder\fillarray_function\fillarray_function\obj\Debug\fillarray_function.csprojResolveAssemblyReference.cache
+C:\Users\almas\Desktop\New folder\fillarray_function\fillarray_function\obj\Debug\fillarray_function.exe
+C:\Users\almas\Desktop\New folder\fillarray_function\fillarray_function\obj\Debug\fillarray_function.pdb
